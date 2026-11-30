@@ -1,0 +1,16 @@
+.idea
+__pycache__
+Ice_giants
+Anzellini*
+Assignment_1.pdf
+burnman_test.py
+Composition.txt
+*.m
+main.py
+Model_1.py
+MOdel_1b.py
+PPI*
+Nu*
+pyrolite*
+stone.py
+Tavrg*
